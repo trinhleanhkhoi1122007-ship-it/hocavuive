@@ -1,0 +1,197 @@
+/* ... Mã CSS hiện tại cho #shark, #human1, #human2, ... @keyframes của bạn ... */
+
+/* -------------------------------------------------------------------------- */
+/* --- CSS BỔ SUNG CHO PHẦN ĐIỀU KHIỂN VÀ BACKGROUND --- */
+/* -------------------------------------------------------------------------- */
+
+/* Cài đặt chung cho Body */
+body {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: background-image 1s ease-in-out; /* Hiệu ứng chuyển cảnh mượt mà */
+    height: 100vh;
+    margin: 0;
+    overflow: hidden; 
+}
+
+/* Định nghĩa 4 lớp nền (Cần đảm bảo file ảnh tồn tại trong thư mục images/) */
+.bg-1 {
+    background-image: url('images/canh1.jpg'); 
+}
+.bg-2 {
+    background-image: url('images/canh2.jpg');
+}
+.bg-3 {
+    background-image: url('images/canh3.jpg');
+}
+.bg-4 {
+    background-image: url('images/canh4.jpg');
+}
+
+/* Định vị và style cho container chứa nút điều khiển */
+#controls {
+    position: fixed; /* Cố định ở góc màn hình */
+    top: 10px;
+    right: 10px;
+    z-index: 1000; /* Đảm bảo các nút nằm trên cùng */
+    display: flex;
+    flex-direction: column; /* Xếp các nút theo chiều dọc */
+    gap: 5px;
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.85); /* Nền mờ cho nút dễ nhìn */
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+#controls button {
+    padding: 10px 15px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    border-radius: 4px;
+    background-color: #007bff; /* Màu xanh dương */
+    color: white;
+    transition: background-color 0.2s, transform 0.1s;
+}
+#controls button:hover {
+    background-color: #0056b3;
+}
+#controls button:active {
+    transform: translateY(1px); /* Hiệu ứng nhấn */
+}
+#shark{
+    left:100px; top:400px;
+    position:absolute;
+    animation-name: Shark;
+    animation-duration: 10s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-play-state:running;
+}
+@keyframes Shark{
+    0% {left:100px; top:400px;}
+    20% {left:300px; top:400px;}
+    40% {left:500px; top:300px;}
+    50% {left:600px; top:50px;}
+    60% {left:600px; top:100px;}
+    80% {left:500px; top:200px;}
+    100% {left:100px; top:400px; transform:scaleX(-1);}
+
+}
+#human1{
+    left:100px; top:400px;
+    position:absolute;
+    animation-name: Human1;
+    animation-duration: 20s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-play-state:running;
+}
+@keyframes Human1{
+    10% {left:200px; top:600px;}
+    20% {left:400px; top:300px;}
+    40% {left:900px; top:100px;}
+    50% {left:60px; top:250px;}
+    60% {left:500px; top:200px;}
+    80% {left:1000px; top:400px;}
+    100% {left:200px; top:500px; transform:scaleX(-1);}
+
+}
+#human2{
+    left:10px; top:200px;
+    position:absolute;
+    animation-name: Human2;
+    animation-duration: 15s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-play-state:running;
+}
+@keyframes Human2{
+    10% {left:500px; top:700px;}
+    20% {left:300px; top:400px;}
+    40% {left:500px; top:100px;}
+    50% {left:360px; top:50px;}
+    60% {left:450px; top:270px;}
+    80% {left:100px; top:3800px;}
+    100% {left:1000px; top:1500px; transform:scaleX(-1);}
+
+}
+#human3{
+    left:300px; top:100px;
+    position:absolute;
+    animation-name: Human3;
+    animation-duration: 20s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-play-state:running;
+}
+@keyframes Human3{
+    10% {left:400px; top:600px;}
+    20% {left:790px; top:300px;}
+    40% {left:900px; top:100px;}
+    50% {left:740px; top:300px;}
+    60% {left:1500px; top:600px;}
+    80% {left:700px; top:60px;}
+    100% {left:200px; top:500px; transform:scaleX(-1);}
+
+}
+#turtle{
+    left:100px; top:100px;
+    position:absolute;
+    animation-name: Turtle;
+    animation-duration: 40s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-play-state:running;
+}
+@keyframes Turtle{
+    10% {left:200px; top:200px;}
+    20% {left:290px; top:300px;}
+    40% {left:300px; top:350px;}
+    50% {left:400px; top:500px;}
+    60% {left:500px; top:600px;}
+    80% {left:700px; top:700px;}
+    100% {left:200px; top:800px; transform:scaleX(-1);}
+
+}
+
+
+#fish{
+    left:50px; top:600px;
+    position:absolute;
+    animation-name: fish;
+    animation-duration: 25s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-play-state:running;
+}
+@keyframes fish{
+    10% {left:200px; top:200px;}
+    20% {left:680px; top:400px;}
+    40% {left:500px; top:750px;}
+    50% {left:400px; top:500px;}
+    60% {left:600px; top:900px;}
+    80% {left:400px; top:300px;}
+    100% {left:500px; top:500px; transform:scaleX(-1);}
+
+}
+#ca{
+    left:10px; top:300px;
+    position:absolute;
+    animation-name: ca;
+    animation-duration: 20s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-play-state:running;
+}
+@keyframes ca{
+    10% {left:50px; top:200px;}
+    20% {left:440px; top:680px;}
+    40% {left:550px; top:420px;}
+    50% {left:660px; top:800px;}
+    60% {left:300px; top:560px;}
+    80% {left:800px; top:670px;}
+    100% {left:700px; top:500px; transform:scaleX(-1);}
+
+}
